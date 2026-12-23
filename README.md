@@ -5,7 +5,7 @@
 > Status: version 0.1.0, 2026-12-23
 
 <!-- badges:start -->
-[![AI cost: about USD 530](https://img.shields.io/badge/AI_cost-about_USD_530-blue)](docs/effort.md) [![Tests: 1223](https://img.shields.io/badge/Tests-1223-brightgreen)](docs/effort.md) [![Coverage: 93.9 %](https://img.shields.io/badge/Coverage-93.9_%25-brightgreen)](docs/effort.md) [![Downloads: no release yet](https://img.shields.io/badge/Downloads-no_release_yet-blue)](docs/effort.md)
+[![AI cost: about USD 530](https://img.shields.io/badge/AI_cost-about_USD_530-blue)](docs/effort.md) [![Tests: 1223](https://img.shields.io/badge/Tests-1223-brightgreen)](docs/effort.md) [![Coverage: 93.9 %](https://img.shields.io/badge/Coverage-93.9_%25-brightgreen)](docs/effort.md) [![Downloads: 2](https://img.shields.io/badge/Downloads-2-blue)](docs/effort.md)
 <!-- badges:end -->
 
 mergewarden-monitor shows the runs of [MergeWarden](https://mergewarden.de) on one machine and controls them.

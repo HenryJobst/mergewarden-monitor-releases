@@ -5,7 +5,7 @@
 > Stand: Version 0.1.0, 2026-12-23
 
 <!-- badges:start -->
-[![KI-Kosten: rund 530 USD](https://img.shields.io/badge/KI--Kosten-rund_530_USD-blue)](docs/effort.de.md) [![Tests: 1223](https://img.shields.io/badge/Tests-1223-brightgreen)](docs/effort.de.md) [![Abdeckung: 93.9 %](https://img.shields.io/badge/Abdeckung-93.9_%25-brightgreen)](docs/effort.de.md) [![Downloads: noch kein Release](https://img.shields.io/badge/Downloads-noch_kein_Release-blue)](docs/effort.de.md)
+[![KI-Kosten: rund 530 USD](https://img.shields.io/badge/KI--Kosten-rund_530_USD-blue)](docs/effort.de.md) [![Tests: 1223](https://img.shields.io/badge/Tests-1223-brightgreen)](docs/effort.de.md) [![Abdeckung: 93.9 %](https://img.shields.io/badge/Abdeckung-93.9_%25-brightgreen)](docs/effort.de.md) [![Downloads: 2](https://img.shields.io/badge/Downloads-2-blue)](docs/effort.de.md)
 <!-- badges:end -->
 
 mergewarden-monitor zeigt die Durchläufe von [MergeWarden](https://mergewarden.de) auf einem Rechner und steuert
